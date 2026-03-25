@@ -1,0 +1,29 @@
+# depslib dependency file v1.0
+1772622394 source:d:\academics\8. semester 8 (spring 26)\cse 327\design pattern\weatherstationclient\client.cpp
+	"Client.h"
+	<iostream>
+
+1772621738 d:\academics\8. semester 8 (spring 26)\cse 327\design pattern\weatherstationclient\client.h
+	"Observer.h"
+	<iostream>
+
+1772621855 d:\academics\8. semester 8 (spring 26)\cse 327\design pattern\weatherstationclient\observer.h
+
+1772622449 source:d:\academics\8. semester 8 (spring 26)\cse 327\design pattern\weatherstationclient\weatherdata.cpp
+	"WeatherData.h"
+
+1772621469 d:\academics\8. semester 8 (spring 26)\cse 327\design pattern\weatherstationclient\weatherdata.h
+	<iostream>
+	<vector>
+	<algorithm>
+	"Subject.h"
+	"Observer.h"
+
+1772621797 d:\academics\8. semester 8 (spring 26)\cse 327\design pattern\weatherstationclient\subject.h
+	"Observer.h"
+
+1772622489 source:d:\academics\8. semester 8 (spring 26)\cse 327\design pattern\weatherstationclient\main.cpp
+	<iostream>
+	"WeatherData.h"
+	"Client.h"
+
